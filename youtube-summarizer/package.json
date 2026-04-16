@@ -1,0 +1,14 @@
+{
+  "name": "youtube-summarizer",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "YouTube video summarizer using Apify + Claude",
+  "main": "index.mjs",
+  "scripts": {
+    "summarize": "node index.mjs"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.0",
+    "dotenv": "^16.3.1"
+  }
+}
